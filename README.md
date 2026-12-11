@@ -18,7 +18,7 @@
 
 ## 快速開始
 
-- 看展示頁：雙擊 `04 工作交付/4_產品展示頁/index.html`
+- 看展示頁：雙擊 `04 工作交付/4_產品展示頁/index.html`。部署成網站時，最外層的 `index.html` 會自動跳到展示頁（Vercel 匯入時 Framework 選 Other，不用 build）
 - 從原檔重新產生全部成果並檢查：
 
 ```bash
